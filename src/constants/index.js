@@ -17,7 +17,7 @@ const navLinks = [
   },
 ];
 
-const resumeLink={resume: "/pdf/main.pdf"};
+const resumeLink={resume: "/pdf/Nutthawat Panyangnoi Resume.pdf"};
 
 
 const PROJECTS = [
